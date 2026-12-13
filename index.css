@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', 'Noto Sans Kannada', sans-serif;
+  background-color: #f6f9f8;
+  color: #1e293b;
+}
+
+.breathing-orb {
+  transition: transform 1s ease-in-out, background-color 0.8s ease;
+}
