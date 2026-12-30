@@ -631,14 +631,14 @@ export default function StudentView({ t, lang, students, setStudents, setMessage
                     <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">
                       Govt. of India • 24/7 Toll-Free
                     </span>
-                    <h4 className="text-base font-bold text-slate-900 mt-1">Tele-Jahnavi Gangamma: 7019007556</h4>
+                    <h4 className="text-base font-bold text-slate-900 mt-1">Tele-help: 112</h4>
                   </div>
                   <a
-                    href="tel:7019007556"
+                    href="tel:112"
                     className="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm shrink-0"
                   >
                     <Phone className="w-4 h-4" />
-                    <span>Call 7019007556</span>
+                    <span>Call 112</span>
                   </a>
                 </div>
                 <p className="text-xs text-slate-600 mt-2 leading-relaxed">
